@@ -693,3 +693,10 @@
 - Repaired `scripts/fastani_matrix_array.slurm` so the containerized FastANI call uses the defined uppercase `REFERENCE_LIST_FILE` variable when passing `--rl`.
 - Verified `scripts/fastani_matrix_array.slurm` with `bash -n`.
 - Ran a non-compute dry run for array task 0 using `CONTAINER_RUNTIME=printf`; the script now reaches the container command construction without the previous unbound-variable failure and stops only because the dry-run runtime does not create a FastANI output file.
+
+# 2026-12-22 Multi-species Mash PCoA figure
+
+- Ran `module load R/gcc11/4.4.0` and `Rscript scripts/plot_multispecies_mash_pcoa.R phylogeny/multispecies_mash/pcoa_20261222_v4` on the saved 87-by-87 symmetric Mash distance matrix from completed job 1564985 (`k=21`, sketch size 10,000). This was bounded plotting on the login node; no Mash computation or SLURM job was run.
+- The final new run contains labeled PDF/SVG/300-DPI PNG figures, all 87 coordinate rows, a 12-row owned-isolate inventory, reference-species counts, ordination QC, and a caption. The first two axes explain 49.58% and 21.70% of the sum of positive eigenvalues. Thirty-five eigenvalues are negative, so the two-axis view approximates the original distances.
+- The matrix includes five references for six NCBI species and only four for *V. ostreicida*. It contains five Buck and six SRA assemblies; Buck_BI0607_2 is listed in the owned-isolate TSV with blank coordinates because the existing Vibrio Mash panel excluded its Bacillus-dominated or mixed assembly. Labels were visually checked in the final PNG; the crowded *V. vulnificus* cluster uses spaced callouts.
+- Earlier `pcoa_20261222/` and `_v2/` are retained as incomplete/diagnostic renders after an unavailable SVG device and label crowding; `_v3/` is the corrected visual precursor. Use `_v4/` as the final deliverable. No original Mash output was replaced.

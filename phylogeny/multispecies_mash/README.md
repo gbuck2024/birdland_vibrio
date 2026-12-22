@@ -1,5 +1,11 @@
 # Multi-species Vibrio genome-distance tree
 
+## Principal coordinate analysis view (2026-12-22)
+
+The saved 87-by-87 Mash matrix also supports an exploratory PCoA view. Run `module load R/gcc11/4.4.0` and then `Rscript scripts/plot_multispecies_mash_pcoa.R phylogeny/multispecies_mash/pcoa_NEW_RUN` from the project root, choosing a new output directory. The script validates the matrix, records coordinates and reference counts, lists all 12 owned Buck/SRA isolates (including one absent from this matrix), and creates a labeled PDF, SVG, and 300-DPI PNG plus a caption. The completed figure is in `pcoa_20261222_v4/`.
+
+The existing matrix has only four *V. ostreicida* references; other NCBI species each have five. Buck_BI0607_2 is absent for the reason below. Neither point positions nor color imply a confirmed species call for Buck or SRR assemblies. The two displayed axes are an approximation because the distance matrix has negative PCoA eigenvalues.
+
 ## Biological question
 
 How do the project Buck and newly sequenced SRR isolates relate to the available NCBI and Mullis Vibrio genome references across species?

@@ -1,0 +1,13 @@
+sample_id	source_group	genome_id	matrix_status	assembly_fasta	pcoa1	pcoa2	note
+Buck_BI0607_1_WKDL250009588-1A_233TFCLT4_L7	Buck isolate	Buck_BI0607_1	included	ambiguous_isolate_resolution/taxonomic_filtering/assemblies/Buck_BI0607_1_Vibrio/scaffolds.fasta	0.00149078109558692	-0.125573193324042	
+Buck_BI0607_2_WKDL250009588-1A_233TFCLT4_L7	Buck isolate	Buck_BI0607_2	excluded_from_existing_Mash_matrix				Vibrio panel excludes this Bacillus-dominated or mixed assembly; see Mash README
+Buck_BS0607_9_WKDL250009588-1A_233TFCLT4_L7	Buck isolate	Buck_BS0607_9	included	assembly_filtered_subsampled_isolate/assemblies/Buck_BS0607_9_WKDL250009588-1A_233TFCLT4_L7_50x/scaffolds.fasta	0.0581936182273352	0.0168781045291497	
+Buck_CB0707_82_WKDL250009588-1A_233TFCLT4_L7	Buck isolate	Buck_CB0707_82	included	assembly_filtered_subsampled_isolate/assemblies/Buck_CB0707_82_WKDL250009588-1A_233TFCLT4_L7_25x/scaffolds.fasta	0.056170960567051	0.0231952729728383	
+Buck_NB0507_14_WKDL250009588-1A_233TFCLT4_L7	Buck isolate	Buck_NB0507_14	included	ambiguous_isolate_resolution/taxonomic_filtering/assemblies/Buck_NB0507_14_Vibrio/scaffolds.fasta	-0.120316754527252	0.0319582412709807	
+Buck_NB0507_8_WKDL250009588-1A_233TFCLT4_L7	Buck isolate	Buck_NB0507_8	included	assembly_filtered_subsampled_isolate/assemblies/Buck_NB0507_8_WKDL250009588-1A_233TFCLT4_L7_100x/scaffolds.fasta	0.0562222696135944	0.0204036523965764	
+SRR37851509_L7	SRR isolate	SRR37851509_L7	included	assembly_sra/assemblies/SRR37851509_L7/contigs.fasta	-0.11954038678001	0.0195632450510679	
+SRR37851510_L7	SRR isolate	SRR37851510_L7	included	assembly_sra/assemblies/SRR37851510_L7/contigs.fasta	-0.11954038678001	0.0195632450510678	
+SRR37852094_L7	SRR isolate	SRR37852094_L7	included	assembly_sra/assemblies/SRR37852094_L7/contigs.fasta	-0.129780792530332	0.0288608379372847	
+SRR37852095_L7	SRR isolate	SRR37852095_L7	included	assembly_sra/assemblies/SRR37852095_L7/contigs.fasta	-0.132042456481005	0.0327872077977451	
+SRR37852096_L7	SRR isolate	SRR37852096_L7	included	assembly_sra/assemblies/SRR37852096_L7/contigs.fasta	-0.127875832532396	0.0317052515344713	
+SRR37852097_L7	SRR isolate	SRR37852097_L7	included	assembly_sra/assemblies/SRR37852097_L7/contigs.fasta	0.0562763274358438	0.0198334565441798	

@@ -1,0 +1,88 @@
+genome_id	display_label	source_group	plot_group	reference_species	genome_fasta	pcoa1	pcoa2
+v_alginolyticus	v_alginolyticus	NCBI reference	V. alginolyticus	V. alginolyticus	reference/v_alginolyticus_ref.fasta	-0.127365489408294	0.0290255134129561
+valginolyticus_e110	valginolyticus_e110	NCBI reference	V. alginolyticus	V. alginolyticus	reference/v_alginolyticus_non_core/genomes/GCF_023650915.1_ASM2365091v1_genomic.fna.gz	-0.129981573264264	0.0298827281058792
+valginolyticus_v208	valginolyticus_v208	NCBI reference	V. alginolyticus	V. alginolyticus	reference/v_alginolyticus_non_core/genomes/GCF_029023705.1_ASM2902370v1_genomic.fna.gz	-0.126016819650321	0.0267111693495512
+valginolyticus_zj_0	valginolyticus_zj_0	NCBI reference	V. alginolyticus	V. alginolyticus	reference/v_alginolyticus_non_core/genomes/GCF_047497145.1_ASM4749714v1_genomic.fna.gz	-0.130569750585879	0.0284450612841084
+valginolyticus_hlbs_07	valginolyticus_hlbs_07	NCBI reference	V. alginolyticus	V. alginolyticus	reference/v_alginolyticus_non_core/genomes/GCF_023169625.1_ASM2316962v1_genomic.fna.gz	-0.126457131602022	0.0311762535747684
+vdiabolicus_fa3	vdiabolicus_fa3	NCBI reference	V. diabolicus	V. diabolicus	reference/v_diabolicus_non_core/genomes/GCF_011801455.1_ASM1180145v1_genomic.fna.gz	-0.133024930788088	0.0312551138404844
+vdiabolicus_fdaargos_105	vdiabolicus_fdaargos_105	NCBI reference	V. diabolicus	V. diabolicus	reference/v_diabolicus_non_core/genomes/GCF_002953395.1_ASM295339v1_genomic.fna.gz	-0.130496334536349	0.0335763158563313
+vdiabolicus_zf102	vdiabolicus_zf102	NCBI reference	V. diabolicus	V. diabolicus	reference/v_diabolicus_non_core/genomes/GCF_054111865.1_ASM5411186v1_genomic.fna.gz	-0.129963673897718	0.0288727796605109
+vdiabolicus_mzt14	vdiabolicus_mzt14	NCBI reference	V. diabolicus	V. diabolicus	reference/v_diabolicus_non_core/genomes/GCF_056531025.1_ASM5653102v1_genomic.fna.gz	-0.135377755290442	0.0329826331498655
+vdiabolicus_3098	vdiabolicus_3098	NCBI reference	V. diabolicus	V. diabolicus	reference/v_diabolicus_non_core/genomes/GCF_040969975.1_ASM4096997v1_genomic.fna.gz	-0.129287713420773	0.0282922456063011
+vostreicida_cect_7398	vostreicida_cect_7398	NCBI reference	V. ostreicida	V. ostreicida	reference/v_ostreicida_non_core/genomes/GCF_030409575.1_ASM3040957v1_genomic.fna.gz	-0.0739686418161556	-0.0348453913203775
+vostreicida_ucd_kl16	vostreicida_ucd_kl16	NCBI reference	V. ostreicida	V. ostreicida	reference/v_ostreicida_non_core/genomes/GCF_001957165.1_ASM195716v1_genomic.fna.gz	-0.0726929890072008	-0.0384662327359091
+v_ostreicida_PP203	v_ostreicida_PP203	NCBI reference	V. ostreicida	V. ostreicida	reference/v_ostreicida_PP203_ref.fasta	-0.0740312723817126	-0.0350776725938794
+v_ostreicida_r172	v_ostreicida_r172	NCBI reference	V. ostreicida	V. ostreicida	reference/v_ostreicida_r172_ref.fasta	-0.0727645223735345	-0.0398148481846668
+v_parahaemolyticus	v_parahaemolyticus	NCBI reference	V. parahaemolyticus	V. parahaemolyticus	reference/v_parahaemolyticus_ref.fasta	-0.119140043076061	0.0234427372964476
+vpara_atcc_17802	vpara_atcc_17802	NCBI reference	V. parahaemolyticus	V. parahaemolyticus	reference/v_parahaemolyticus_non_core/genomes/GCF_001558495.2_ASM155849v2_genomic.fna.gz	-0.117274817942562	0.0212924759790406
+vpara_vp18	vpara_vp18	NCBI reference	V. parahaemolyticus	V. parahaemolyticus	reference/v_parahaemolyticus_non_core/genomes/GCF_057321345.1_vp18_genomic.fna.gz	-0.117342603183292	0.0166634290934218
+vpara_lvp2	vpara_lvp2	NCBI reference	V. parahaemolyticus	V. parahaemolyticus	reference/v_parahaemolyticus_non_core/genomes/GCF_013393865.1_ASM1339386v1_genomic.fna.gz	-0.120232354036081	0.0206303889144172
+vpara_2012aw_0154	vpara_2012aw_0154	NCBI reference	V. parahaemolyticus	V. parahaemolyticus	reference/v_parahaemolyticus_non_core/genomes/GCF_009665495.1_ASM966549v1_genomic.fna.gz	-0.119015075382924	0.0219253325942777
+v_vulnificus	v_vulnificus	NCBI reference	V. vulnificus	V. vulnificus	reference/v_vulnificus_ref.fasta	0.0568938878512786	0.0209514786886869
+vv_7356	vv_7356	NCBI reference	V. vulnificus	V. vulnificus	reference/v_vulnificus_non_mullis/genomes/GCF_046581405.1_NHRI_VV7356_1.0_genomic.fna.gz	0.0571938217804062	0.0230869439065667
+vv_env1	vv_env1	NCBI reference	V. vulnificus	V. vulnificus	reference/v_vulnificus_non_mullis/genomes/GCF_003047125.1_ASM304712v1_genomic.fna.gz	0.0573259137049838	0.01876338776354
+vv_2142_77	vv_2142_77	NCBI reference	V. vulnificus	V. vulnificus	reference/v_vulnificus_non_mullis/genomes/GCF_009665475.1_ASM966547v1_genomic.fna.gz	0.056307788787083	0.0218168543634618
+vv_24_vb00699	vv_24_vb00699	NCBI reference	V. vulnificus	V. vulnificus	reference/v_vulnificus_non_mullis/genomes/GCF_056820805.1_ASM5682080v1_genomic.fna.gz	0.0556500846203846	0.0188773956126902
+vcidicii_2423_01	vcidicii_2423_01	NCBI reference	V. cidicii	V. cidicii	reference/v_cidicii_non_mullis/genomes/GCF_009665415.1_ASM966541v1_genomic.fna.gz	0.00129475178849645	-0.124734421456878
+vcidicii_vc01	vcidicii_vc01	NCBI reference	V. cidicii	V. cidicii	reference/v_cidicii_non_mullis/genomes/GCF_051352415.1_ASM5135241v1_genomic.fna.gz	0.00205564302046163	-0.123250884712407
+vcidicii_2020rz130	vcidicii_2020rz130	NCBI reference	V. cidicii	V. cidicii	reference/v_cidicii_non_mullis/genomes/GCF_043840705.1_ASM4384070v1_genomic.fna.gz	0.00234376075536633	-0.127892640827611
+vcidicii_pnusav005519	vcidicii_pnusav005519	NCBI reference	V. cidicii	V. cidicii	reference/v_cidicii_non_mullis/genomes/GCA_052253365.2_PDT002897843.3_genomic.fna.gz	0.00637934836505177	-0.126510714143007
+vcidicii_2538_88	vcidicii_2538_88	NCBI reference	V. cidicii	V. cidicii	reference/v_cidicii_non_mullis/genomes/GCF_001597935.1_ASM159793v1_genomic.fna.gz	0.0036624099713222	-0.126588196531626
+vnavarrensis_atcc_51183	vnavarrensis_atcc_51183	NCBI reference	V. navarrensis	V. navarrensis	reference/v_navarrensis_non_mullis/genomes/GCF_000764325.1_2540-90v1.0_genomic.fna.gz	-0.00320427842834605	-0.141063352809736
+vnavarrensis_20_vb00237	vnavarrensis_20_vb00237	NCBI reference	V. navarrensis	V. navarrensis	reference/v_navarrensis_non_mullis/genomes/GCF_015767675.1_ASM1576767v1_genomic.fna.gz	-0.00516611032608915	-0.138112648563984
+vnavarrensis_2462_79	vnavarrensis_2462_79	NCBI reference	V. navarrensis	V. navarrensis	reference/v_navarrensis_non_mullis/genomes/GCF_009763725.1_ASM976372v1_genomic.fna.gz	-0.00882672720701846	-0.135587941221676
+vnavarrensis_08_2462	vnavarrensis_08_2462	NCBI reference	V. navarrensis	V. navarrensis	reference/v_navarrensis_non_mullis/genomes/GCF_009665215.1_ASM966521v1_genomic.fna.gz	-0.00982152494988686	-0.132450046346692
+vnavarrensis_pnusav006652	vnavarrensis_pnusav006652	NCBI reference	V. navarrensis	V. navarrensis	reference/v_navarrensis_non_mullis/genomes/GCA_048162665.1_PDT002644466.1_genomic.fna.gz	-0.00659044569972683	-0.135026862090673
+mullis2019_18022	mullis2019_18022	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215355.1_ASM421535v1_genomic.fna.gz	0.0564142183527184	0.0194329660515904
+mullis2019_18023	mullis2019_18023	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215325.1_ASM421532v1_genomic.fna.gz	0.0573120066958917	0.0187531129043351
+mullis2019_18024	mullis2019_18024	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215335.1_ASM421533v1_genomic.fna.gz	0.0598095139130428	0.0192513417151103
+mullis2019_18025	mullis2019_18025	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215315.1_ASM421531v1_genomic.fna.gz	0.058958874090662	0.0230401650004941
+mullis2019_18026	mullis2019_18026	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215295.1_ASM421529v1_genomic.fna.gz	0.0589664370665623	0.0186718261849073
+mullis2019_18027	mullis2019_18027	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215225.1_ASM421522v1_genomic.fna.gz	0.0585283384487222	0.01702918850422
+mullis2019_18028	mullis2019_18028	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215255.1_ASM421525v1_genomic.fna.gz	0.0569924078358557	0.0182272519066252
+mullis2019_18029	mullis2019_18029	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215235.1_ASM421523v1_genomic.fna.gz	0.0572725683758564	0.0191718013011238
+mullis2019_18030	mullis2019_18030	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215215.1_ASM421521v1_genomic.fna.gz	0.0572929970279985	0.0187462759188686
+mullis2019_18031	mullis2019_18031	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215195.1_ASM421519v1_genomic.fna.gz	0.0602543624375713	0.0166502421430682
+mullis2019_18032	mullis2019_18032	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215155.1_ASM421515v1_genomic.fna.gz	0.0585021959973759	0.0180263488722773
+mullis2019_18033	mullis2019_18033	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214675.1_ASM421467v1_genomic.fna.gz	0.0583695303350243	0.0165919965211288
+mullis2019_18034	mullis2019_18034	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214575.1_ASM421457v1_genomic.fna.gz	0.0577740773886504	0.0182850308662383
+mullis2019_18035	mullis2019_18035	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214665.1_ASM421466v1_genomic.fna.gz	0.0603327208787808	0.0210608825600072
+mullis2019_18036	mullis2019_18036	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214655.1_ASM421465v1_genomic.fna.gz	0.0584589598577935	0.0197930328753737
+mullis2019_18037	mullis2019_18037	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214595.1_ASM421459v1_genomic.fna.gz	0.0597349607292509	0.0188034624145566
+mullis2019_18038	mullis2019_18038	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214625.1_ASM421462v1_genomic.fna.gz	0.0601840056107447	0.0188281748385252
+mullis2019_18039	mullis2019_18039	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214755.1_ASM421475v1_genomic.fna.gz	0.0573139040280988	0.01877709881069
+mullis2019_18040	mullis2019_18040	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214695.1_ASM421469v1_genomic.fna.gz	0.0581613645095012	0.0212738813272329
+mullis2019_18041	mullis2019_18041	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214765.1_ASM421476v1_genomic.fna.gz	0.0572596528863529	0.021701329232789
+mullis2019_18042	mullis2019_18042	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214565.1_ASM421456v1_genomic.fna.gz	0.0569895604538048	0.0235191704650308
+mullis2019_18043	mullis2019_18043	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214715.1_ASM421471v1_genomic.fna.gz	0.0588926592462702	0.0206212311486044
+mullis2019_18044	mullis2019_18044	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214555.1_ASM421455v1_genomic.fna.gz	0.0577229254893395	0.0193077575165283
+mullis2019_18045	mullis2019_18045	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214465.1_ASM421446v1_genomic.fna.gz	0.0591548814723971	0.0198644913000165
+mullis2019_18047	mullis2019_18047	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214455.1_ASM421445v1_genomic.fna.gz	0.0604367396550606	0.0176568028748258
+mullis2019_18048	mullis2019_18048	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214525.1_ASM421452v1_genomic.fna.gz	0.0575645771559295	0.0226035914980759
+mullis2019_18049	mullis2019_18049	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214355.1_ASM421435v1_genomic.fna.gz	0.0580832549300184	0.0176205381045917
+mullis2019_18050	mullis2019_18050	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214385.1_ASM421438v1_genomic.fna.gz	0.0587147929104431	0.0197040197786688
+mullis2019_18051	mullis2019_18051	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214475.1_ASM421447v1_genomic.fna.gz	0.0554832967083752	0.0204590799238622
+mullis2019_18052	mullis2019_18052	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214395.1_ASM421439v1_genomic.fna.gz	0.0576867910440328	0.0225085457909658
+mullis2019_18053	mullis2019_18053	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214375.1_ASM421437v1_genomic.fna.gz	0.0565549751128563	0.0220575322848347
+mullis2019_18054	mullis2019_18054	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214365.1_ASM421436v1_genomic.fna.gz	0.0571533961501429	0.0189272078696475
+mullis2019_18055	mullis2019_18055	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214495.1_ASM421449v1_genomic.fna.gz	0.0599557694422524	0.0201303948057449
+mullis2019_18056	mullis2019_18056	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215005.1_ASM421500v1_genomic.fna.gz	0.0562465184470684	0.0220693715170241
+mullis2019_18057	mullis2019_18057	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215045.1_ASM421504v1_genomic.fna.gz	0.057101229852882	0.0196746403681745
+mullis2019_18058	mullis2019_18058	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215035.1_ASM421503v1_genomic.fna.gz	0.060207683271529	0.0205865985151909
+mullis2019_18059	mullis2019_18059	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004214995.1_ASM421499v1_genomic.fna.gz	0.0576695379093749	0.018927883476198
+mullis2019_18060	mullis2019_18060	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215015.1_ASM421501v1_genomic.fna.gz	0.0563581638133135	0.0238489620736068
+mullis2019_18061	mullis2019_18061	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215095.1_ASM421509v1_genomic.fna.gz	0.0571347552742091	0.0216621312037277
+mullis2019_18062	mullis2019_18062	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215105.1_ASM421510v1_genomic.fna.gz	0.0577961741278982	0.0223946230942246
+mullis2019_18063	mullis2019_18063	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215135.1_ASM421513v1_genomic.fna.gz	0.0571013925699104	0.0197157484631012
+mullis2019_18064	mullis2019_18064	Mullis reference	Mullis et al. (2019)		reference/expanded_vv/genomes/GCF_004215145.1_ASM421514v1_genomic.fna.gz	0.0583456487979372	0.0166005617026883
+Buck_BI0607_1	Buck_BI0607_1	Buck isolate	Our isolates (Buck / SRA)		ambiguous_isolate_resolution/taxonomic_filtering/assemblies/Buck_BI0607_1_Vibrio/scaffolds.fasta	0.00149078109558692	-0.125573193324042
+Buck_BS0607_9	Buck_BS0607_9	Buck isolate	Our isolates (Buck / SRA)		assembly_filtered_subsampled_isolate/assemblies/Buck_BS0607_9_WKDL250009588-1A_233TFCLT4_L7_50x/scaffolds.fasta	0.0581936182273352	0.0168781045291497
+Buck_CB0707_82	Buck_CB0707_82	Buck isolate	Our isolates (Buck / SRA)		assembly_filtered_subsampled_isolate/assemblies/Buck_CB0707_82_WKDL250009588-1A_233TFCLT4_L7_25x/scaffolds.fasta	0.056170960567051	0.0231952729728383
+Buck_NB0507_14	Buck_NB0507_14	Buck isolate	Our isolates (Buck / SRA)		ambiguous_isolate_resolution/taxonomic_filtering/assemblies/Buck_NB0507_14_Vibrio/scaffolds.fasta	-0.120316754527252	0.0319582412709807
+Buck_NB0507_8	Buck_NB0507_8	Buck isolate	Our isolates (Buck / SRA)		assembly_filtered_subsampled_isolate/assemblies/Buck_NB0507_8_WKDL250009588-1A_233TFCLT4_L7_100x/scaffolds.fasta	0.0562222696135944	0.0204036523965764
+SRR37851509_L7	SRR37851509_L7	SRR isolate	Our isolates (Buck / SRA)		assembly_sra/assemblies/SRR37851509_L7/contigs.fasta	-0.11954038678001	0.0195632450510679
+SRR37851510_L7	SRR37851510_L7	SRR isolate	Our isolates (Buck / SRA)		assembly_sra/assemblies/SRR37851510_L7/contigs.fasta	-0.11954038678001	0.0195632450510678
+SRR37852094_L7	SRR37852094_L7	SRR isolate	Our isolates (Buck / SRA)		assembly_sra/assemblies/SRR37852094_L7/contigs.fasta	-0.129780792530332	0.0288608379372847
+SRR37852095_L7	SRR37852095_L7	SRR isolate	Our isolates (Buck / SRA)		assembly_sra/assemblies/SRR37852095_L7/contigs.fasta	-0.132042456481005	0.0327872077977451
+SRR37852096_L7	SRR37852096_L7	SRR isolate	Our isolates (Buck / SRA)		assembly_sra/assemblies/SRR37852096_L7/contigs.fasta	-0.127875832532396	0.0317052515344713
+SRR37852097_L7	SRR37852097_L7	SRR isolate	Our isolates (Buck / SRA)		assembly_sra/assemblies/SRR37852097_L7/contigs.fasta	0.0562763274358438	0.0198334565441798

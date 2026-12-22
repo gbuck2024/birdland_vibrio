@@ -1,5 +1,12 @@
 # Next Steps
 
+## 2026-12-22 Mash PCoA figure
+
+- Use the final vector figure and caption in `phylogeny/multispecies_mash/pcoa_20261222_v4/`. The 87-row coordinate table and 12-row owned-isolate inventory document all plotted and excluded project samples.
+- If exactly five *V. ostreicida* references are required, identify and validate a fifth assembly, then compute a new Mash distance matrix in a separate SLURM stage before rerunning PCoA. The saved matrix has only four, so a fifth point cannot be inferred from this ordination.
+- Compare Buck/SRA placement with reciprocal ANI/aligned fraction and assembly QC before assigning species or interpreting close points as independent biological isolates.
+
+
 ## 2026-11-12 NB0507-14 Fig. 2
 
 - Place the reviewed two-panel figure from `ani/abrcms_poster/ani/figures/nb0507_14_original_vs_25x_20261112_v5/` into the poster, preferably using its vector PDF or SVG. Keep `figure_caption.md` with the figure. The two panels share GC/log-coverage scales and broad Kraken2 colors; the inset expands low coverage in the 25× panel. Do not infer contaminant removal from the composition difference.
