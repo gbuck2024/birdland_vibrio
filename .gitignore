@@ -513,6 +513,19 @@
 /phylogeny/multispecies_mash/run.lock/
 /phylogeny/multispecies_mash/logs/
 
+# Separate BI0607_2 Mash comparison: retain code, small tables, reports, and figures.
+/phylogeny/bi0607_2_mash_ordination_20261222/sketches/
+/phylogeny/bi0607_2_mash_ordination_20261222/combined_panel.msh
+/phylogeny/bi0607_2_mash_ordination_20261222/distances.tsv
+/phylogeny/bi0607_2_mash_ordination_20261222/run.lock/
+/phylogeny/bi0607_2_mash_ordination_20261222/logs/
+!/phylogeny/bi0607_2_mash_ordination_20261222/logs/
+/phylogeny/bi0607_2_mash_ordination_20261222/logs/*
+!/phylogeny/bi0607_2_mash_ordination_20261222/logs/slurm/
+/phylogeny/bi0607_2_mash_ordination_20261222/logs/slurm/*
+!/phylogeny/bi0607_2_mash_ordination_20261222/logs/slurm/.gitkeep
+/phylogeny/bi0607_2_mash_ordination_20261222/COMPLETE
+
 # ABRCMS poster depth run: preserve code, manifests, metrics, and figures in Git.
 /ani/abrcms_poster/ani/gc_coverage_kraken_depth_20261111/subsampled_reads/
 /ani/abrcms_poster/ani/gc_coverage_kraken_depth_20261111/assembly/

@@ -1,0 +1,10 @@
+metric	value
+genomes	92
+directional_pairs	8464
+unique_nonself_pairs	4186
+max_distance_asymmetry	0.0
+max_old_panel_distance_delta	0.0
+zero_shared_nonself_pairs	87
+distance_one_nonself_pairs	87
+min_shared_hashes_nonself	0
+max_shared_hashes_nonself	10000

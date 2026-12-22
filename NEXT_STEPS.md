@@ -1,11 +1,15 @@
 # Next Steps
 
+## 2026-12-22 BI0607_2 Mash ordination completed
+
+- Job `1587996` completed with exit `0:0`; do not resubmit it into the occupied stage. Review the completed figures, pairwise table, and `output_review_20261222.md` under `phylogeny/bi0607_2_mash_ordination_20261222/`.
+- For publication, replot into a new figure directory to resolve overlapping global labels and use an opaque white heatmap background. Compare Mash evidence with prior reciprocal ANI/AF and BUSCO; the four BI0607_2 assembly conditions are correlated technical comparisons. The 87 zero-shared Bacillus–Vibrio pairs and negative PCoA eigenvalues limit global geometry.
+
 ## 2026-12-22 Mash PCoA figure
 
 - Use the final vector figure and caption in `phylogeny/multispecies_mash/pcoa_20261222_v4/`. The 87-row coordinate table and 12-row owned-isolate inventory document all plotted and excluded project samples.
 - If exactly five *V. ostreicida* references are required, identify and validate a fifth assembly, then compute a new Mash distance matrix in a separate SLURM stage before rerunning PCoA. The saved matrix has only four, so a fifth point cannot be inferred from this ordination.
 - Compare Buck/SRA placement with reciprocal ANI/aligned fraction and assembly QC before assigning species or interpreting close points as independent biological isolates.
-
 
 ## 2026-11-12 NB0507-14 Fig. 2
 
